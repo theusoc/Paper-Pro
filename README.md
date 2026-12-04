@@ -134,6 +134,14 @@ Foram utilizadas tabelas associativas para representar relacionamentos muitos pa
 
 As tabelas utilizam chaves primárias e estrangeiras para manter a integridade dos dados.
 
+### Documentação da modelagem
+
+Os documentos de modelagem do banco de dados estão disponíveis no repositório:
+
+- `MER_PaperPro.pdf`: Modelo Entidade-Relacionamento, com entidades, relacionamentos e cardinalidades.
+- `Modelo_Fisico_PaperPro.pdf`: Modelo físico, apresentando tabelas, atributos, tipos de dados e chaves primárias e estrangeiras.
+- `PaperPro_Modelagem.mwb`: Arquivo editável da modelagem no MySQL Workbench.
+
 ## 7. Regras de negócio
 
 - Um produto pertence a uma categoria.
@@ -159,8 +167,9 @@ As tabelas utilizam chaves primárias e estrangeiras para manter a integridade d
 
 1. Abra o MySQL Workbench.
 2. Conecte-se ao servidor MySQL.
-3. Execute o script SQL disponibilizado junto ao projeto.
-4. Confirme a criação do banco `paperpro` e de suas tabelas.
+3. Abra o arquivo `paperpro.sql`, disponível na raiz deste repositório.
+4. Execute o script SQL.
+5. Confirme a criação do banco `paperpro` e de suas tabelas.
 
 ### Configuração da conexão
 
@@ -182,32 +191,41 @@ Não publique senhas reais ou credenciais pessoais no GitHub.
 4. Compile o projeto utilizando **Build → Build Solution**.
 5. Execute o projeto pelo Visual Studio.
 
-## 9. Segurança e organização
+## 9. Acesso de demonstração
+
+Para facilitar a avaliação acadêmica, foi disponibilizada uma conta administrativa de demonstração:
+
+- **E-mail:** admin@paperpro.com
+- **Senha:** 123456
+
+Essas credenciais são destinadas exclusivamente à demonstração do projeto.
+
+## 10. Segurança e organização
 
 O sistema utiliza consultas parametrizadas para reduzir riscos de injeção de SQL. Operações importantes, como vendas, movimentações de estoque e recebimento de compras, utilizam transações para manter a consistência dos dados.
 
 As credenciais de acesso devem ser protegidas. A implementação atual de autenticação utiliza a estrutura de usuários do banco e deve receber melhorias de segurança, incluindo armazenamento de senhas com hash, antes de ser utilizada em produção.
 
-## 10. Considerações finais
+## 11. Considerações finais
 
 O desenvolvimento do PaperPro permitiu aplicar conhecimentos de programação orientada a objetos, desenvolvimento de interfaces gráficas, banco de dados relacionais e integração entre aplicação e banco de dados.
 
 O projeto reúne funcionalidades importantes para o gerenciamento de uma papelaria, oferecendo uma solução organizada para controle de cadastros, estoque, vendas, compras e relatórios.
 
-## 11. Integrantes
+## 12. Integrantes
 
 **Instituição:** UNINOVE – Universidade Nove de Julho  
 **Curso:** Ciência da Computação  
 **Projeto:** PaperPro – Sistema de Gerenciamento de Papelaria
 
 **Integrantes do grupo:**
-- Matheus Da Siva Dantas - 924119885
-- Brunno Oliveira Siqueira - 924116941
-- João Pedro da Silva - 924118210
-- Cleber Mendes de Freitas - 924113048
-- Kevin Alexei Costa Fonseca 924106023
 
-## 12. Repositório
+- Matheus da Silva Dantas – 924119885
+- Brunno Oliveira Siqueira – 924116941
+- João Pedro da Silva – 924118210
+- Cleber Mendes de Freitas – 924113048
+- Kevin Alexei Costa Fonseca – 924106023
+
+## 13. Repositório
 
 Projeto desenvolvido para fins acadêmicos.
-
